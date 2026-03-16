@@ -1,0 +1,6 @@
+botbuilder-core==4.14.7
+botbuilder-integration-aiohttp==4.14.7
+botbuilder-schema==4.14.7
+botframework-connector==4.14.7
+aiohttp==3.8.5
+yarl>=1.8.1

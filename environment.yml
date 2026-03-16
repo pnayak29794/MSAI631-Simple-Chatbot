@@ -1,0 +1,13 @@
+name: MSAI631_MBF
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.8.2
+  - pip
+  - pip:
+    - botbuilder-core==4.14.7
+    - botbuilder-integration-aiohttp==4.14.7
+    - botbuilder-schema==4.14.7
+    - botframework-connector==4.14.7
+    - aiohttp==3.8.5
